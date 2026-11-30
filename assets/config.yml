@@ -1028,6 +1028,12 @@ services:
         url: "https://github.com/ArminiusTux/WinARM64-binaries/releases/tag/tsMuxeR"
         target: "_blank" # optional html aFame: "Media"
 
+      - name: "MKVToolNix"
+        logo: "assets/tools/mkvtoolnix.png"
+        subtitle: "unofficial build. set of tools to create, alter and inspect Matroska files"
+        url: "https://github.com/tordona/mkvtoolnix-win-arm64/releases"
+        target: "_blank"
+
   - name: "Audio Editing"
     icon: "fa-solid fa-wave-square"
     items:
@@ -1276,6 +1282,12 @@ services:
         url: "https://www.freac.org/downloads-mainmenu-33"
         target: "_blank" # optional html a tag target attribute
         
+      - name: "tageditor"
+        logo: "assets/tools/tageditor.png"
+        subtitle: "Tag editor for  MP4/M4A/AAC, ID3, Vorbis, Opus, FLAC and Matroska"
+        url: "https://github.com/Martchus/tageditor/releases"
+        target: "_blank" # optional html a tag target attribute
+
   - name: "Social"
     icon: "fa-solid fa-message"
     items:
@@ -3085,7 +3097,7 @@ services:
         subtitle: "Switch between windows of the same app."
         url: "https://github.com/sigoden/window-switcher/releases" # URL to download the app
         target: "_blank"
-        
+
       - name: "BeyondTrust Remote Support"
         logo: "assets/tools/beyondtrustremote.png"
         subtitle: "Enterprise remote support from anywhere."
@@ -3351,7 +3363,7 @@ services:
         subtitle: "Complete solutions for disc burning, imaging, and bootable USB drive creation."
         url: "https://www.anyburn.com/download.php"
         target: "_blank"
-        
+
       - name: "Text Grab"
         logo: "assets/tools/textgrab.png"
         subtitle: "Use OCR in Windows quickly and easily with Text Grab."
@@ -3387,13 +3399,13 @@ services:
         subtitle: "Open-source, fast, lightweight Windows screenshot tool with annotations, OCR, uploads, pinned captures, GIF recording, and MP4 screen recording."
         url: "https://github.com/Benoks/EShot/releases"
         target: "_blank"
-        
+
       - name: "Capster"
         logo: "assets/tools/capster.png"
         subtitle: "Screen and video capture with 1TB of free cloud storage."
         url: "https://github.com/jasperdevs/odd-snap/releases"
         target: "_blank"
-        
+
       - name: "HttpMaster"
         logo: "assets/tools/httpmaster.png"
         subtitle: "HTTP testing and debugging"
@@ -3435,7 +3447,7 @@ services:
         subtitle: "Paid private voice dictation app. Native ARM64 build (x64 also available): hold a key, speak, and the text is typed into any app; speech is recognized on the device. Free days and a 10-day trial, then US$6.90 per month or US$69 per year."
         url: "https://yapapp.cc/windows"
         target: "_blank" # optional html a tag target attribute
-        
+
       - name: "O&O ShutUp10++"
         logo: "assets/tools/oo-shutup10.png"
         subtitle: "Free antispy tool for Windows 10 and 11"
@@ -3459,6 +3471,18 @@ services:
         subtitle: "ARM64. Open-source cross-platform .NET/Avalonia app with GUI, TUI, CLI, and a built-in read-only MCP server for structured project context with live preview, secret redaction, and syntax-aware compression."
         tag: "ARM64"
         url: "https://github.com/Avazbek22/DevProjex/releases"
+        target: "_blank"
+
+      - name: "Video Duplicate Finder"
+        logo: "assets/tools/vdf.png"
+        subtitle: "Find duplicated video (and image) files"
+        url: "https://github.com/0x90d/videoduplicatefinder/releases"
+        target: "_blank"
+
+      - name: "OpenLogi"
+        logo: "assets/tools/openlogi.png"
+        subtitle: "Local-first alternative to Logitech Options+"
+        url: "https://openlogi.org/#install"
         target: "_blank"
 
   - name: "Cross-Device Integration"
@@ -3603,6 +3627,18 @@ services:
         url: "https://github.com/Jeric-X/SyncClipboard/releases"
         target: "_blank" # optional html a tag target attribute
   
+      - name: "Brokkr Flash"
+        logo: "assets/tools/brokkr.png"
+        subtitle: "ross-platform Samsung device flashing utility"
+        url: "https://github.com/Gabriel2392/brokkr-flash/releases"
+        target: "_blank" # optional html a tag target attribute
+
+      - name: "samloader"
+        logo: "assets/tools/clionly.png"
+        subtitle: "All-in-one Samsung firmware download and flash tool."
+        url: "https://samloader.com/download/"
+        target: "_blank" # optional html a tag target attribute
+
   - name: "VPN"
     icon: "fa-solid fa-globe"
     items:
@@ -5495,6 +5531,18 @@ services:
         url: "https://github.com/twvd/snow/releases"
         target: "_blank" # optional html a tag target attribute
 
+      - name: "Basilisk II"
+        logo: "assets/tools/basiliskii.png"
+        subtitle: "Open Source 68k Macintosh emulator"
+        url: "https://github.com/tordona/macemu/releases"
+        target: "_blank" # optional html a tag target attribute
+
+      - name: "SheepSaver"
+        logo: "assets/tools/sheepshaver.png"
+        subtitle: "MacOS run-time environment to run classic MacOS applications"
+        url: "https://github.com/tordona/macemu/releases"
+        target: "_blank" # optional html a tag target attribute
+
       - name: "BluetoothHandsFreeToggle"
         logo: "assets/tools/bluetooth-hands-free-toggle.png"
         subtitle: "Open-source Windows utility for ARM64 that recovers clean Bluetooth stereo by fixing headsets stuck in low-quality Hands-Free mode with safe reset, disable, and restore options."
@@ -6758,6 +6806,18 @@ services:
         url: "https://quinton-ashley.itch.io/nostlan"
         target: "_blank" # optional html a tag target attribute
         
+      - name: "4DO"
+        logo: "assets/tools/4d0.png"
+        subtitle: "Modernized fork of legacy 3DO emulator"
+        url: "https://github.com/tordona/4DO/releases"
+        target: "_blank" # optional html a tag target attribute
+
+      - name: "5D0"
+        logo: "assets/tools/5d0.png"
+        subtitle: "Modern 3DO Interactive Multiplayer emulator"
+        url: "https://github.com/purelogiccode/5DO/releases"
+        target: "_blank" # optional html a tag target attribute
+
   - name: "Games"
     icon: "fa-solid fa-gamepad"
     items:
