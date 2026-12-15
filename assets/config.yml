@@ -3158,6 +3158,12 @@ services:
         url: "https://github.com/shanselman/PeekDesktop/releases"
         target: "_blank"
 
+      - name: "Servy"
+        logo: "assets/tools/servy.png"
+        subtitle: "Run apps as native Windows services."
+        url: "https://github.com/aelassas/servy/releases"
+        target: "_blank"
+
       - name: "Nightingale"
         logo: "assets/tools/nightingale.png"
         subtitle: "Resource-efficient REST API client for Windows"
