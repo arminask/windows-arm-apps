@@ -2055,6 +2055,12 @@ services:
         subtitle: "Experiment with dark mode via darkmodelib library for 7-Zip and its fork 7-Zip-zstd."
         url: "https://github.com/ozone10/7zip-Dark7zip/releases"
         target: "_blank" # optional html a tag target attribute
+
+      - name: "WinRAR"
+        logo: "assets/tools/winrar.png"
+        subtitle: "Create and manage RAR archives and other compression file formats."
+        url: "https://www.rarlab.com/download.htm"
+        target: "_blank" # optional html a tag target attribute
         
       - name: "Bandizip"
         logo: "assets/tools/bandizip.png"
