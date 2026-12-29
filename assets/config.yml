@@ -447,6 +447,12 @@ services:
         subtitle: "Open-source, ultimate YouTube music player."
         url: "https://github.com/pear-devs/pear-desktop/releases"
         target: "_blank" # optional html a tag target attribute
+
+      - name: "Zenith Player"
+        logo: "assets/tools/zenith.png"
+        subtitle: "Open-source desktop player for YouTube Music with synced lyrics and an equalizer."
+        url: "https://github.com/tonieninja/zenith-player/releases/latest"
+        target: "_blank" # optional html a tag target attribute
         
       - name: "Trdo (Tiny Internet Radio Player)"
         logo: "assets/tools/trdo.png"
