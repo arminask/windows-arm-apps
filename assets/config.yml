@@ -7851,6 +7851,12 @@ services:
         url: "https://ollama.com/"
         target: "_blank" # optional html a tag target attribute
 
+      - name: "TriDrake"
+        logo: "assets/tools/tridrake.png"
+        subtitle: "ARM64. Open-source inference engine that runs Qwen4-35B-A3B locally on Snapdragon X2 Elite laptops using the NPU, GPU and CPU together."
+        url: "https://github.com/kylezhu88/TriDrake/releases/latest"
+        target: "_blank"
+
       - name: "ONNX Runtime"
         logo: "assets/tools/onnx.png"
         subtitle: "a cross-platform, high performance ML inferencing and training accelerator"
