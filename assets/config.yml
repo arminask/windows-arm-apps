@@ -2053,6 +2053,18 @@ services:
         url: "https://www.adobe.com/creativecloud/desktop-app.html"
         target: "_blank" # optional html a tag target attribute
 
+      - name: "Refto"
+        logo: "assets/tools/refto.png"
+        subtitle: "ARM64, beta. Reference library for images, videos, PDFs and web pages, with search by what a picture shows. AI runs on the computer by default. Paid, 15-day trial."
+        url: "https://refto.one/"
+        target: "_blank" # optional html a tag target attribute
+
+      - name: "Pik"
+        logo: "assets/tools/pik.png"
+        subtitle: "ARM64, beta. Colour picker in the system tray, with palettes and a contrast checker. Paid, 15-day trial."
+        url: "https://actnow.dev/pik"
+        target: "_blank" # optional html a tag target attribute
+
   - name: "Compression"
     icon: "fa-solid fa-file-zipper"
     items:
